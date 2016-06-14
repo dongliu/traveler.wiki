@@ -1,1 +1,1 @@
-[Dev manual](https://github.com/dongliu/traveler/wiki/Development-Manual)
+[Development Manual](https://github.com/dongliu/traveler/wiki/Development-Manual)
