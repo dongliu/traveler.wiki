@@ -61,3 +61,9 @@ Sublime Text have some powerful packages for development of node.js based Web ap
 }
 ```
 You can use [Package Control](https://packagecontrol.io/installation) to install and manager the packages. 
+
+# Update supported input type in form builder
+
+The form builder `public/javascripts/form-builder.js` depends on the `public/builder/input.js` for defining form inputs HTML snippets and `public/builder/spec.js` for defining specification controls HTML snippets of those inputs. 
+
+If you want to add new input types in the builder, or change the style or spec of an input type, you will need to update the corresponding jade files in the directory of `inputview` and `builderview`. You will need to run `template.js` in order to generate the `input.js` and `spec.js` files. Every time you run the `template.js` script, you need to update the `root.templatizer` in the generated js files to `root.spec` or `root.input` in order to load the named object correctly in `builder.js`. 
